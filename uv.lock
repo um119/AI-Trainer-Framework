@@ -1,0 +1,17 @@
+version = 1
+requires-python = ">=3.8"
+
+[[package]]
+name = "numpy"
+version = "1.24.3"
+source = "registry"
+
+[[package]]
+name = "pandas"
+version = "2.0.3"
+source = "registry"
+
+[[package]]
+name = "python-dotenv"
+version = "1.0.0"
+source = "registry"
